@@ -1,0 +1,19 @@
+# java-logistics-rate-limited-worker
+
+> A Java queue worker that rate-limits shipment events and records proof-of-delivery references.
+
+## What this repository proves
+
+User outcome: A compact Java worker decision for shipment events, acknowledgement, and proof-of-delivery references.
+Use case: logistics-queue-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `queue.publish`
+
+Infrai capabilities used: queue.create, queue.publish, queue.consume, queue.ack, queue.nack
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
